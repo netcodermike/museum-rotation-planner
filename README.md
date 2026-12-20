@@ -19,3 +19,7 @@ Provide unique IDs, inclusive ISO start dates, exclusive ISO end dates, and nonn
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `skipped_ids`
+
+Identify unselected displays by end date. Input files support UTF-8 with or without a byte order mark.
